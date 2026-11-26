@@ -1,11 +1,15 @@
-"""Writes the diagnosis line to the MakeFun output directory.
+"""Fridge Light Attachment Disorder diagnosis entry for make.fun.
 
-Fridge Light Attachment Disorder entry.
+This module provides the diagnosis line for the make.fun competition entry,
+encapsulating the humorous observation about frequent fridge-opening behavior
+and its (unsuccessful) prognosis.
 """
 
-import os
-
+# Diagnosis line for make.fun competition entry
 DIAGNOSIS_LINE = "Diagnosis: you open the fridge every ten minutes hoping the light is a friend. I've run the numbers. It isn't. Prognosis: still hungry."
+
+
+import os
 
 
 def main():
